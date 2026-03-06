@@ -24,6 +24,7 @@ A vegetarian Takoyaki, replacing the oyster with mushroom. Neesd a gas hob, does
 ### Vegetarian Dashi
 
 * 1 piece kombu (approx 10cm square)
+  * Sometimes sold as just 'kelp', but you want specific types of Kelp with the right flavour. Look for 'dashi' in the description.
 * 2tbsp kelp granules
 * flax seed oil
 
