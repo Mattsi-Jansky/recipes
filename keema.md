@@ -26,7 +26,7 @@ Dry, spiced veggie mince curry with peas. Serve with rice and/or wraps/chapatti.
 * 6 green cardamom pods
 * 2 bay leaves
 * 2 tsp ground coriander
-* 2 tsp cumin
+* 2 tsp ground cumin
 * 1 tsp Kashmiri red chilli
 * 1/2tsp tumeric
 * 1tsp garam masala
@@ -41,7 +41,7 @@ Dry, spiced veggie mince curry with peas. Serve with rice and/or wraps/chapatti.
 * Mash the 8 beyond burgers, store in a container
   * A potao masher can help here
 * Measure out 6 cloves, 2 cinnamon sticks, 6 cardamom pods, and 2 bay leaves and add to a small container
-* Mesure 2 tsp ground coriander, 2 tsp cumin, 1 tsp Kashmiri red chilli, 1/2tsp tumeric into a small container
+* Mesure 2 tsp ground coriander, 2 tsp ground cumin, 1 tsp Kashmiri red chilli, 1/2tsp tumeric into a small container
 
 ## Cooking
 
@@ -50,7 +50,7 @@ Dry, spiced veggie mince curry with peas. Serve with rice and/or wraps/chapatti.
 * Start timer
 * 2 MINS: Add the onions
 * 12 MINS: Add the ginger and garlic
-* 13 MINS: Add the 2 tsp ground coriander, 2 tsp cumin, 1 tsp Kashmiri red chilli, 1/2tsp tumeric into a small container
+* 13 MINS: Add the 2 tsp ground coriander, 2 tsp ground cumin, 1 tsp Kashmiri red chilli, 1/2tsp tumeric into a small container
 * 16 MINS: Add the mashed burger/mince. Cook the water off until lightly browned
 * Measure 150g of frozen peas into a container
 * 34 MINS: Prepare 1tbsp tomato puree and 1tsp salt
